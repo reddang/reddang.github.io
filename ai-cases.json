@@ -4,7 +4,7 @@
         "code": "SC3",
         "category": "H",
         "title": "Early warning for distributor stock-outs",
-        "ai_type": "ML",
+        "ai_type": "ML · Early warning",
         "date": "2026-11",
         "featured": true,
         "thumb": "assets/case-studies/sc3-thumb.jpg",
@@ -29,7 +29,7 @@
         "id": "a1-bakery-forecast",
         "code": "A1",
         "title": "How many loaves to bake each morning",
-        "ai_type": "Forecasting",
+        "ai_type": "ML · Forecasting",
         "date": "2026-11",
         "featured": true,
         "thumb": "assets/case-studies/a1-thumb.jpg",
@@ -37,11 +37,11 @@
         "metrics": [
             {
                 "value": "13.8% → 5.7%",
-                "label": "shortages (test period)"
+                "label": "shortages (exam, Jan–Jun 2022)"
             },
             {
                 "value": "−28%",
-                "label": "total money lost"
+                "label": "money lost (exam, Jan–Jun 2022)"
             }
         ],
         "data_note": "Hypothetical scenario on public Kaggle data",

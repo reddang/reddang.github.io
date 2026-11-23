@@ -4,7 +4,7 @@ document.addEventListener('DOMContentLoaded', () => {
     initNav();
     initSliders(document.querySelectorAll('.slider-nav[data-for="timeline-track"]'));
 
-    fetch('projects.json?v=2026-11-sd2')
+    fetch('projects.json?v=2026-11-ainative')
         .then(res => res.json())
         .then(projects => {
             if (document.getElementById('detail')) {
@@ -21,7 +21,7 @@ document.addEventListener('DOMContentLoaded', () => {
         .catch(err => console.error('Could not load projects.json', err));
 
     if (document.getElementById('ai-case-list')) {
-        fetch('ai-cases.json?v=2026-11-sc3')
+        fetch('ai-cases.json?v=2026-11-ainative')
             .then(res => res.json())
             .then(renderAiCases)
             .catch(err => console.error('Could not load ai-cases.json', err));

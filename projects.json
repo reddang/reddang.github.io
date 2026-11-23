@@ -72,7 +72,7 @@
                     },
                     {
                         "title": "Integrate AI rather than build it",
-                        "text": "I evaluated the trade-offs and integrated third-party computer vision and chatbot services to automate store operations and merchant support."
+                        "text": "I evaluated the trade-offs and integrated third-party AI: a Gemini-based chatbot that answers merchant questions from FinViet's own content (RAG), and computer vision for store operations. The integration was completed before I left; release was scheduled afterwards."
                     },
                     {
                         "title": "Give merchants reasons to come back",
@@ -108,11 +108,11 @@
             },
             {
                 "src": "assets/img/fv_5.webp",
-                "caption": "AI chatbot (concept)"
+                "caption": "AI chatbot (Gemini + RAG, integrated, pre-release)"
             },
             {
                 "src": "assets/img/fv_6.webp",
-                "caption": "AI computer vision (concept)"
+                "caption": "AI computer vision (integrated, pre-release)"
             }
         ],
         "media": [
@@ -385,7 +385,7 @@
         "thumb_bg": "#1b2048",
         "cover": "assets/img/cabina_v4_transcript.webp",
         "tags": [
-            "AI",
+            "AI-powered",
             "Chrome Extension",
             "Live Translation",
             "Solo build"
@@ -434,7 +434,7 @@
                     },
                     {
                         "title": "Change the business model",
-                        "text": "Version 3 asked users to bring their own AI API key and buy a yearly license. The target users did not want to set up cloud keys, so version 4 moved to a free transcript plus prepaid translation hours with no subscription. Prepaid hours also cap the cost of each user at what they paid."
+                        "text": "Version 3 used the Gemini API and asked users to bring their own API key and buy a yearly license. The target users did not want to set up cloud keys, so version 4 moved to a free transcript plus prepaid translation hours with no subscription. Prepaid hours also cap the cost of each user at what they paid."
                     },
                     {
                         "title": "Manual language choice over auto-detect",
