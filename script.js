@@ -21,7 +21,7 @@ document.addEventListener('DOMContentLoaded', () => {
         .catch(err => console.error('Could not load projects.json', err));
 
     if (document.getElementById('ai-case-list')) {
-        fetch('ai-cases.json?v=2026-11-ainative')
+        fetch('ai-cases.json?v=2026-11-demo')
             .then(res => res.json())
             .then(renderAiCases)
             .catch(err => console.error('Could not load ai-cases.json', err));
@@ -229,6 +229,7 @@ function aiCaseCard(c) {
                 <div class="card-actions">
                     ${pdf.en ? `<a class="btn btn-small" href="${esc(pdf.en)}" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> Read (EN)</a>` : ''}
                     ${pdf.vi ? `<a class="btn btn-ghost btn-small" href="${esc(pdf.vi)}" target="_blank" rel="noopener">Tiếng Việt</a>` : ''}
+                    ${c.demo ? `<a class="btn btn-ghost btn-small" href="${esc(c.demo)}" target="_blank" rel="noopener"><i class="fa-solid fa-play"></i> Try the demo</a>` : ''}
                 </div>
             </div>
         </article>`;

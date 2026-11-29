@@ -48,6 +48,33 @@
         "pdf": {
             "en": "assets/case-studies/case-a1-bakery-forecast-en.pdf",
             "vi": "assets/case-studies/case-a1-bakery-forecast-vi.pdf"
-        }
+        },
+        "demo": "assets/case-studies/demo-a1-bakery.html?lang=en"
+    },
+    {
+        "id": "a2-staff-scheduling",
+        "code": "A2",
+        "title": "Staffing shifts to customer demand across a store chain",
+        "ai_type": "ML · Forecasting",
+        "date": "2026-11",
+        "featured": true,
+        "thumb": "assets/case-studies/a2-thumb.jpg",
+        "summary": "A 10-store sandwich chain builds rotas from the last 4 weeks and is short-staffed at lunch. AI failed its first exam by overstaffing; after the fix it cut customers not served in time by 30%. Money saved is small, so I recommend it for service, not wages.",
+        "metrics": [
+            {
+                "value": "2.0% → 1.4%",
+                "label": "not served in time (live run, Feb–Mar 2013)"
+            },
+            {
+                "value": "8 of 10",
+                "label": "stores with lower total cost"
+            }
+        ],
+        "data_note": "Hypothetical scenario on public data (Sandwich Analytics, Mendeley Data)",
+        "pdf": {
+            "en": "assets/case-studies/case-a2-staff-scheduling-en.pdf",
+            "vi": "assets/case-studies/case-a2-staff-scheduling-vi.pdf"
+        },
+        "demo": "assets/case-studies/demo-a2-staffing.html?lang=en"
     }
 ]
