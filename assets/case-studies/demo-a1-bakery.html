@@ -213,5 +213,45 @@ document.addEventListener("change",e=>{const t=e.target;if(!t.dataset)return;
  if(t.dataset.h){S.res[t.dataset.h].h=t.value?+t.value:null;S.closed=false;render()}});
 reset();render();
 </script>
+
+<!-- portfolio-guide: added for the portfolio copy only -->
+<style>
+.cmp .fill{display:block}
+.guide{margin:10px 0 0;padding:12px 14px;border:1px solid var(--line);border-left:4px solid var(--navy);border-radius:12px;background:var(--surface);font-size:14px;line-height:1.5}
+.guide p{margin:0 0 10px}
+.guide .row{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+.guide button{font:inherit;font-weight:700;border:0;border-radius:999px;padding:8px 16px;cursor:pointer;background:var(--navy);color:var(--bg)}
+.guide a{color:inherit;opacity:.8;font-size:13px}
+.guide a:hover{opacity:1}
+</style>
+<script>
+(function(){
+  const G={"en": {"lead": "<b>How to read this demo:</b> AI suggests how much to bake tomorrow, you adjust and lock the plan, then compare it with the shop’s current method (bake what sold a year ago). It opens on a public holiday. Over the whole Jan–Jun 2022 exam, AI cut money lost by 28%.", "go": "See the week’s result →", "back": "← All case studies", "pdf": "Read case A1 (PDF)"}, "vi": {"lead": "<b>Cách xem demo:</b> AI gợi ý số bánh cho ngày mai, bạn chỉnh rồi chốt, sau đó so với cách tiệm đang làm (làm theo số bán năm trước). Demo mở vào một ngày lễ. Trên cả kỳ thi tháng 1–6/2022, AI giảm 28% tiền mất.", "go": "Xem kết quả cả tuần →", "back": "← Tất cả case study", "pdf": "Đọc case A1 (PDF)"}}, PDF="case-a1-bakery-forecast";
+  const box=document.createElement("div");box.className="guide";box.id="guide";
+  document.getElementById("demo").before(box);
+  const btns=()=>[...document.querySelectorAll("button")];
+  function show(){
+    const g=G[LANG]||G.en;
+    box.innerHTML=`<p>${g.lead}</p><div class="row"><button type="button" id="guide-go">${g.go}</button>`+
+      `<a href="${PDF}-${LANG==="vi"?"vi":"en"}.pdf" target="_blank" rel="noopener">${g.pdf}</a>`+
+      `<a href="../../ai-cases.html">${g.back}</a></div>`;
+    document.getElementById("guide-go").onclick=go;
+  }
+  function go(){
+    // Lock the AI suggestion if nothing is locked yet, open the summary, fast-forward once if it is empty
+    const lockTxt=T[LANG].lock(0).split(":")[0];
+    const lock=btns().find(b=>b.textContent.trim().startsWith(lockTxt)&&!b.disabled);
+    if(lock)lock.click();
+    const s3=document.querySelector('#steps [data-step="3"]');
+    if(s3&&!s3.disabled)s3.click();
+    const ff=btns().find(b=>b.textContent.trim()===T[LANG].auto&&!b.disabled);
+    if(ff)ff.click();
+    document.getElementById("steps").scrollIntoView({behavior:"smooth",block:"start"});
+  }
+  show();
+  // chrome() rewrites the footer whenever the language changes; follow it
+  new MutationObserver(show).observe(document.getElementById("foot"),{childList:true,characterData:true,subtree:true});
+})();
+</script>
 </body>
 </html>
