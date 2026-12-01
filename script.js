@@ -21,7 +21,7 @@ document.addEventListener('DOMContentLoaded', () => {
         .catch(err => console.error('Could not load projects.json', err));
 
     if (document.getElementById('ai-case-list')) {
-        fetch('ai-cases.json?v=2026-11-demo')
+        fetch('ai-cases.json?v=2026-12-sc3demo')
             .then(res => res.json())
             .then(renderAiCases)
             .catch(err => console.error('Could not load ai-cases.json', err));

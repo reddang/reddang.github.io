@@ -23,7 +23,8 @@
         "pdf": {
             "en": "assets/case-studies/case-sc3-distributor-stockouts-en.pdf",
             "vi": "assets/case-studies/case-sc3-distributor-stockouts-vi.pdf"
-        }
+        },
+        "demo": "assets/case-studies/demo-sc3-stockout-alerts.html?lang=en"
     },
     {
         "id": "a1-bakery-forecast",
