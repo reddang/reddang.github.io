@@ -1,81 +1,107 @@
 [
-    {
-        "id": "sc3-distributor-stockouts",
-        "code": "SC3",
-        "category": "H",
-        "title": "Early warning for distributor stock-outs",
-        "ai_type": "ML · Early warning",
-        "date": "2026-11",
-        "featured": true,
-        "thumb": "assets/case-studies/sc3-thumb.jpg",
-        "summary": "An FMCG manufacturer finds out too late which distributor is about to run out, and why. Alerts did not yet beat the existing forecast, but the suggested order cut stock-out days by 13–30%. Next step: an 8-week pilot at 2–3 distributors.",
-        "metrics": [
-            {
-                "value": "−13% to −30%",
-                "label": "stock-out days (suggested order)"
-            },
-            {
-                "value": "69–82%",
-                "label": "causes diagnosed correctly"
-            }
-        ],
-        "data_note": "Hypothetical scenario on demo data, checked on 3 public datasets",
-        "pdf": {
-            "en": "assets/case-studies/case-sc3-distributor-stockouts-en.pdf",
-            "vi": "assets/case-studies/case-sc3-distributor-stockouts-vi.pdf"
-        },
-        "demo": "assets/case-studies/demo-sc3-stockout-alerts.html?lang=en"
+  {
+    "id": "sc3-distributor-stockouts",
+    "code": "SC3",
+    "category": "H",
+    "title": "Early warning for distributor stock-outs",
+    "ai_type": "ML · Early warning",
+    "date": "2026-11",
+    "featured": true,
+    "thumb": "assets/case-studies/sc3-thumb.jpg",
+    "summary": "An FMCG manufacturer finds out too late which distributor is about to run out, and why. Alerts did not yet beat the existing forecast, but the suggested order cut stock-out days by 13–30%. Next step: an 8-week pilot at 2–3 distributors.",
+    "metrics": [
+      {
+        "value": "−13% to −30%",
+        "label": "stock-out days (suggested order)"
+      },
+      {
+        "value": "69–82%",
+        "label": "causes diagnosed correctly"
+      }
+    ],
+    "data_note": "Hypothetical scenario on demo data, checked on 3 public datasets",
+    "pdf": {
+      "en": "assets/case-studies/case-sc3-distributor-stockouts-en.pdf",
+      "vi": "assets/case-studies/case-sc3-distributor-stockouts-vi.pdf"
     },
-    {
-        "id": "a1-bakery-forecast",
-        "code": "A1",
-        "title": "How many loaves to bake each morning",
-        "ai_type": "ML · Forecasting",
-        "date": "2026-11",
-        "featured": true,
-        "thumb": "assets/case-studies/a1-thumb.jpg",
-        "summary": "A bakery bakes by last year's sales and loses money to both leftovers and shortages. I framed the problem, set pass criteria up front and tested AI against the manual method. Recommendation: a 2–3 shop pilot for a chain, not a single-shop rollout.",
-        "metrics": [
-            {
-                "value": "13.8% → 5.7%",
-                "label": "shortages (exam, Jan–Jun 2022)"
-            },
-            {
-                "value": "−28%",
-                "label": "money lost (exam, Jan–Jun 2022)"
-            }
-        ],
-        "data_note": "Hypothetical scenario on public Kaggle data",
-        "pdf": {
-            "en": "assets/case-studies/case-a1-bakery-forecast-en.pdf",
-            "vi": "assets/case-studies/case-a1-bakery-forecast-vi.pdf"
-        },
-        "demo": "assets/case-studies/demo-a1-bakery.html?lang=en"
+    "demo": "assets/case-studies/demo-sc3-stockout-alerts.html?lang=en"
+  },
+  {
+    "id": "a1-bakery-forecast",
+    "code": "A1",
+    "title": "How many loaves to bake each morning",
+    "ai_type": "ML · Forecasting",
+    "date": "2026-11",
+    "featured": true,
+    "thumb": "assets/case-studies/a1-thumb.jpg",
+    "summary": "A bakery bakes by last year's sales and loses money to both leftovers and shortages. I framed the problem, set pass criteria up front and tested AI against the manual method. Recommendation: a 2–3 shop pilot for a chain, not a single-shop rollout.",
+    "metrics": [
+      {
+        "value": "13.8% → 5.7%",
+        "label": "shortages (exam, Jan–Jun 2022)"
+      },
+      {
+        "value": "−28%",
+        "label": "money lost (exam, Jan–Jun 2022)"
+      }
+    ],
+    "data_note": "Hypothetical scenario on public Kaggle data",
+    "pdf": {
+      "en": "assets/case-studies/case-a1-bakery-forecast-en.pdf",
+      "vi": "assets/case-studies/case-a1-bakery-forecast-vi.pdf"
     },
-    {
-        "id": "a2-staff-scheduling",
-        "code": "A2",
-        "title": "Staffing shifts to customer demand across a store chain",
-        "ai_type": "ML · Forecasting",
-        "date": "2026-11",
-        "featured": true,
-        "thumb": "assets/case-studies/a2-thumb.jpg",
-        "summary": "A 10-store sandwich chain builds rotas from the last 4 weeks and is short-staffed at lunch. AI failed its first exam by overstaffing; after the fix it cut customers not served in time by 30%. Money saved is small, so I recommend it for service, not wages.",
-        "metrics": [
-            {
-                "value": "2.0% → 1.4%",
-                "label": "not served in time (live run, Feb–Mar 2013)"
-            },
-            {
-                "value": "8 of 10",
-                "label": "stores with lower total cost"
-            }
-        ],
-        "data_note": "Hypothetical scenario on public data (Sandwich Analytics, Mendeley Data)",
-        "pdf": {
-            "en": "assets/case-studies/case-a2-staff-scheduling-en.pdf",
-            "vi": "assets/case-studies/case-a2-staff-scheduling-vi.pdf"
-        },
-        "demo": "assets/case-studies/demo-a2-staffing.html?lang=en"
-    }
+    "demo": "assets/case-studies/demo-a1-bakery.html?lang=en"
+  },
+  {
+    "id": "a2-staff-scheduling",
+    "code": "A2",
+    "title": "Staffing shifts to customer demand across a store chain",
+    "ai_type": "ML · Forecasting",
+    "date": "2026-11",
+    "featured": true,
+    "thumb": "assets/case-studies/a2-thumb.jpg",
+    "summary": "A 10-store sandwich chain builds rotas from the last 4 weeks and is short-staffed at lunch. AI failed its first exam by overstaffing; after the fix it cut customers not served in time by 30%. Money saved is small, so I recommend it for service, not wages.",
+    "metrics": [
+      {
+        "value": "2.0% → 1.4%",
+        "label": "not served in time (live run, Feb–Mar 2013)"
+      },
+      {
+        "value": "8 of 10",
+        "label": "stores with lower total cost"
+      }
+    ],
+    "data_note": "Hypothetical scenario on public data (Sandwich Analytics, Mendeley Data)",
+    "pdf": {
+      "en": "assets/case-studies/case-a2-staff-scheduling-en.pdf",
+      "vi": "assets/case-studies/case-a2-staff-scheduling-vi.pdf"
+    },
+    "demo": "assets/case-studies/demo-a2-staffing.html?lang=en"
+  },
+  {
+    "id": "a5-review-llm",
+    "code": "A5",
+    "title": "Reading restaurant reviews with an LLM instead of keywords",
+    "ai_type": "LLM · Text classification",
+    "date": "2026-12",
+    "featured": true,
+    "thumb": "assets/case-studies/a5-thumb.jpg",
+    "summary": "A restaurant chain cannot read every review, so severe ones (food poisoning, hair, a dirty venue, rude staff) are seen late. Gemini beat the keyword filter on every metric, but still failed the pass mark (84% caught, 90% needed), so I do not recommend automatic deployment. The root cause: tuning the prompt quietly narrowed the agreed definition of severe.",
+    "metrics": [
+      {
+        "value": "84% vs 72%",
+        "label": "severe reviews caught, LLM vs keywords (90% needed, so it failed)"
+      },
+      {
+        "value": "69% vs 42%",
+        "label": "precision when flagging, LLM vs keywords"
+      }
+    ],
+    "data_note": "Hypothetical scenario on public data (Yelp Open Dataset, Another Broken Egg Cafe, 10 stores)",
+    "pdf": {
+      "en": "assets/case-studies/case-a5-review-llm-en.pdf",
+      "vi": "assets/case-studies/case-a5-review-llm-vi.pdf"
+    },
+    "demo": "assets/case-studies/demo-a5-review-llm.html?lang=en"
+  }
 ]
