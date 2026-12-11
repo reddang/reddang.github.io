@@ -4,7 +4,7 @@ document.addEventListener('DOMContentLoaded', () => {
     initNav();
     initSliders(document.querySelectorAll('.slider-nav[data-for="timeline-track"]'));
 
-    fetch('projects.json?v=2026-11-ainative')
+    fetch('projects.json?v=2026-12-fv')
         .then(res => res.json())
         .then(projects => {
             if (document.getElementById('detail')) {
@@ -90,7 +90,7 @@ function initSliders(navs) {
         const [prev, next] = nav.querySelectorAll('.slider-btn');
         const step = () => {
             const card = track.firstElementChild;
-            return card ? card.getBoundingClientRect().width + parseFloat(getComputedStyle(track).columnGap || 0) : track.clientWidth;
+            return card ? card.getBoundingClientRect().width + (parseFloat(getComputedStyle(track).columnGap) || 0) : track.clientWidth;
         };
         const update = () => {
             const max = track.scrollWidth - track.clientWidth;
