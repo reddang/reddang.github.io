@@ -591,88 +591,75 @@
     {
         "id": "pm-no-code",
         "tier": "shipped",
-        "title": "AI Cho Mọi Người",
-        "tagline": "A Vietnamese course that explains AI from the foundations to LLMs, RAG and AI agents, through a product person's lens. No coding needed.",
+        "title": "AI for Product Managers",
+        "tagline": "A course for product people, in Vietnamese and English: 91 short lessons that follow one AI product from choosing the problem to launch, so you can make the decisions an AI product asks of a PM. No coding needed.",
         "company": "Independent product",
         "logo": "assets/img/pmnocode_logo_hex.png",
         "role": "Course creator",
         "period": "2026",
-        "platform": "Udemy · Unica · 92 lectures",
+        "platform": "Udemy · Unica · 91 lectures",
         "industry": "EdTech · AI",
-        "thumb": "assets/img/aicmn_cover.jpg",
-        "cover": "assets/img/aicmn_cover.jpg",
+        "thumb": "assets/img/aipm_cover.jpg",
+        "cover": "assets/img/aipm_cover.jpg",
         "tags": [
-            "AI Foundations",
+            "AI Products",
             "LLM & RAG",
             "AI Agents",
-            "MLOps"
+            "Evals & Safety"
         ],
         "sections": [
             {
                 "heading": "Who it is for",
-                "html": "<p>Anyone who wants to understand how AI really works without writing code: office staff, product managers, founders and operators who need to judge AI ideas and work well with technical teams.</p>"
+                "html": "<p>Product Managers, Product Owners and Business Analysts who work on AI features or are about to, people moving into AI products from operations, business or customer support, and founders, managers and designers who need to talk with ML teams and engineers.</p>"
             },
             {
                 "heading": "What students learn",
                 "list": [
                     {
-                        "title": "How AI works",
-                        "text": "Machine learning, deep learning and the maths behind them, explained visually."
+                        "title": "Choosing the problem and the data",
+                        "text": "Picking AI problems worth solving, setting metrics, writing a PRD for a feature that can be wrong; labels, held-out sets, leakage and bias."
                     },
                     {
-                        "title": "LLMs and RAG",
-                        "text": "NLP, Transformers, large language models and retrieval-augmented generation."
+                        "title": "Models and LLMs",
+                        "text": "Classic ML, precision and recall, A/B tests; embeddings, tokens, context windows, hallucination, evals, model choice, cost and latency."
                     },
                     {
-                        "title": "Alignment and AI agents",
-                        "text": "How models are aligned, and how agents reason, plan and use tools."
+                        "title": "Prompts, RAG and agents",
+                        "text": "Prompt specs and versioning, retrieval and citations, RAG vs fine-tuning; tools, memory, MCP, prompt injection and agent permissions."
                     },
                     {
-                        "title": "AI in practice",
-                        "text": "Using AI at work, evaluating AI and running it in production (MLOps), and AI applications by industry."
+                        "title": "Launch, safety and business",
+                        "text": "Designing for when the AI is wrong, human handoff, guardrails and red teaming, staged rollout, drift, ROI and pricing."
                     }
                 ]
             },
             {
-                "heading": "Course structure",
-                "html": "<p>92 lectures in Vietnamese (11 hours 40 minutes) across 8 stages: foundations and maths for AI, machine learning, AI in the office, deep learning, NLP, Transformers and LLMs, alignment and AI agents, MLOps and evaluation, and AI by industry. Every lecture comes with its slides.</p>"
+                "heading": "How it is taught",
+                "html": "<p>The whole course follows one product, PM Assist: an AI customer-support app sold to businesses. Each lesson (5 to 8 minutes) is one situation and one PM decision, shown with PM Assist screens and animated diagrams. Every lesson lists its sources. No formulas and no code.</p>"
             },
             {
-                "heading": "How I produced it",
-                "html": "<p>To produce 92 lectures on my own, I built a small automation tool for the studio work: converting slide decks, cleaning up recordings and splitting videos into lectures.</p>"
+                "heading": "Course structure",
+                "html": "<p>91 lessons across 17 parts, in Vietnamese (about 8 hours 50 minutes) and English (about 10 hours): what AI means for a PM, choosing the problem and the metric, data, classic ML, measuring models, LLMs, evals and model choice, prompts, RAG, agents, images and voice, human and machine experience, safety and governance, launch and operations, the business of AI products, and views by industry.</p>"
             }
         ],
         "media": [
             {
                 "type": "video",
-                "src": "assets/media/pmnocode_lecture_1-1.mp4",
-                "poster": "assets/img/pmnocode_lecture_1-1.webp",
-                "caption": "Lecture 1.1: Core concepts (machine learning and LLMs)"
-            },
-            {
-                "type": "video",
-                "src": "assets/media/pmnocode_lecture_1-2-1.mp4",
-                "poster": "assets/img/pmnocode_lecture_1-2-1.webp",
-                "caption": "Lecture 1.2.1: Linear algebra for AI"
-            },
-            {
-                "type": "video",
-                "src": "assets/media/pmnocode_lecture_1-2-2.mp4",
-                "poster": "assets/img/pmnocode_lecture_1-2-2.webp",
-                "caption": "Lecture 1.2.2: Probability and statistics for AI"
-            },
-            {
-                "type": "video",
-                "src": "assets/media/pmnocode_lecture_1-2-3.mp4",
-                "poster": "assets/img/pmnocode_lecture_1-2-3.webp",
-                "caption": "Lecture 1.2.3: Calculus and gradients for AI"
+                "src": "assets/media/aipm_lesson_0-1.mp4",
+                "poster": "assets/img/aipm_lesson_0-1.jpg",
+                "caption": "Lesson 0.1 (English narration): what an AI PM decides"
             }
         ],
         "links": [
             {
                 "type": "udemy",
-                "label": "View on Udemy",
+                "label": "Udemy (Tiếng Việt)",
                 "url": "https://www.udemy.com/course/pm-no-code-ai-product-management-no-code-automation/"
+            },
+            {
+                "type": "udemy",
+                "label": "Udemy (English)",
+                "url": "https://www.udemy.com/course/ai-for-product-managers-build-ai-products-no-code/"
             },
             {
                 "type": "unica",
@@ -704,8 +691,13 @@
         "links": [
             {
                 "type": "udemy",
-                "label": "View on Udemy",
+                "label": "Udemy (Tiếng Việt)",
                 "url": "https://www.udemy.com/course/system-design-for-pm-vi"
+            },
+            {
+                "type": "udemy",
+                "label": "Udemy (English)",
+                "url": "https://www.udemy.com/course/system-design-for-pm-en/"
             },
             {
                 "type": "unica",

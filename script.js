@@ -4,7 +4,7 @@ document.addEventListener('DOMContentLoaded', () => {
     initNav();
     initSliders(document.querySelectorAll('.slider-nav[data-for="timeline-track"]'));
 
-    fetch('projects.json?v=2026-12-fv')
+    fetch('projects.json?v=2026-12-aipm')
         .then(res => res.json())
         .then(projects => {
             if (document.getElementById('detail')) {
