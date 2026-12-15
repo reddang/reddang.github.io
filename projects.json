@@ -370,6 +370,259 @@
         ]
     },
     {
+        "id": "fintech-for-pms",
+        "tier": "shipped",
+        "title": "Fintech for PMs",
+        "tagline": "A course for product people, in Vietnamese and English: 56 short lessons that build a digital wallet from zero and follow the money through the wallet and the bank. No coding needed.",
+        "company": "Independent product",
+        "logo": "assets/img/pmnocode_logo_hex.png",
+        "role": "Course creator",
+        "period": "2026",
+        "platform": "Udemy · 56 lectures",
+        "industry": "EdTech · FinTech",
+        "thumb": "assets/img/fintech_cover.jpg?v=en",
+        "cover": "assets/img/fintech_cover.jpg?v=en",
+        "tags": [
+            "Wallets & Banks",
+            "Ledger & Reconciliation",
+            "Card Payments",
+            "Risk & Compliance"
+        ],
+        "links": [
+            {
+                "type": "udemy",
+                "label": "Udemy (Tiếng Việt)",
+                "url": "https://www.udemy.com/course/fintech-cho-pm/"
+            },
+            {
+                "type": "udemy",
+                "label": "Udemy (English)",
+                "url": "https://www.udemy.com/course/fintech-for-pms-how-digital-wallets-and-banks-work/"
+            }
+        ],
+        "sections": [
+            {
+                "heading": "Who it is for",
+                "html": "<p>Product Owners, Product Managers and Business Analysts working on wallets, payments or digital banking, people moving into financial products from a non-technical background, and founders, operations and support staff who work with a payments team.</p>"
+            },
+            {
+                "heading": "What students learn",
+                "list": [
+                    {
+                        "title": "Where the money sits",
+                        "text": "How a bank holds money, clearing and settlement, the wallet's safeguarding account, fund segregation and KYC."
+                    },
+                    {
+                        "title": "The ledger",
+                        "text": "Append-only records, double-entry bookkeeping, a chart of accounts and daily reconciliation with the bank."
+                    },
+                    {
+                        "title": "Moving money",
+                        "text": "Top up, transfer and withdraw without double charges; bank integration, card payments, QR, refunds and chargebacks."
+                    },
+                    {
+                        "title": "Running a wallet",
+                        "text": "How a wallet makes money, promotions and abuse, risk scoring, anti-money laundering, cross-border transfers and outages."
+                    }
+                ]
+            },
+            {
+                "heading": "How it is taught",
+                "html": "<p>The whole course follows one product, PM Pay: a digital wallet that partners with banks. Each lesson (6 to 8 minutes) takes one problem and one mechanism, with animated diagrams where money moves between parties and the ledger adds one line at a time. Every diagram keeps PM Pay's ledger apart from the real money in the bank, and every lesson lists its sources.</p>"
+            },
+            {
+                "heading": "Course structure",
+                "html": "<p>56 lessons across 11 parts, in Vietnamese (about 5 hours 50 minutes) and English (about 6 hours 36 minutes): banks, how a wallet holds customer money, the ledger, top up and transfer, integrating with banks and partners, card payments, paying shops, value-added services, risk and compliance, and going global.</p>"
+            }
+        ],
+        "media": [
+            {
+                "type": "video",
+                "src": "assets/media/fintech_lesson_0-1.mp4",
+                "poster": "assets/img/fintech_lesson_0-1.jpg",
+                "caption": "Lesson 0.1 (English narration): where does the money live? The six pieces of a wallet"
+            }
+        ],
+        "media_layout": "grid"
+    },
+    {
+        "id": "pm-no-code",
+        "tier": "shipped",
+        "title": "AI for Product Managers",
+        "tagline": "A course for product people, in Vietnamese and English: 91 short lessons that follow one AI product from choosing the problem to launch, so you can make the decisions an AI product asks of a PM. No coding needed.",
+        "company": "Independent product",
+        "logo": "assets/img/pmnocode_logo_hex.png",
+        "role": "Course creator",
+        "period": "2026",
+        "platform": "Udemy · Unica · 91 lectures",
+        "industry": "EdTech · AI",
+        "thumb": "assets/img/aipm_cover.jpg",
+        "cover": "assets/img/aipm_cover.jpg",
+        "tags": [
+            "AI Products",
+            "LLM & RAG",
+            "AI Agents",
+            "Evals & Safety"
+        ],
+        "sections": [
+            {
+                "heading": "Who it is for",
+                "html": "<p>Product Managers, Product Owners and Business Analysts who work on AI features or are about to, people moving into AI products from operations, business or customer support, and founders, managers and designers who need to talk with ML teams and engineers.</p>"
+            },
+            {
+                "heading": "What students learn",
+                "list": [
+                    {
+                        "title": "Choosing the problem and the data",
+                        "text": "Picking AI problems worth solving, setting metrics, writing a PRD for a feature that can be wrong; labels, held-out sets, leakage and bias."
+                    },
+                    {
+                        "title": "Models and LLMs",
+                        "text": "Classic ML, precision and recall, A/B tests; embeddings, tokens, context windows, hallucination, evals, model choice, cost and latency."
+                    },
+                    {
+                        "title": "Prompts, RAG and agents",
+                        "text": "Prompt specs and versioning, retrieval and citations, RAG vs fine-tuning; tools, memory, MCP, prompt injection and agent permissions."
+                    },
+                    {
+                        "title": "Launch, safety and business",
+                        "text": "Designing for when the AI is wrong, human handoff, guardrails and red teaming, staged rollout, drift, ROI and pricing."
+                    }
+                ]
+            },
+            {
+                "heading": "How it is taught",
+                "html": "<p>The whole course follows one product, PM Assist: an AI customer-support app sold to businesses. Each lesson (5 to 8 minutes) is one situation and one PM decision, shown with PM Assist screens and animated diagrams. Every lesson lists its sources. No formulas and no code.</p>"
+            },
+            {
+                "heading": "Course structure",
+                "html": "<p>91 lessons across 17 parts, in Vietnamese (about 8 hours 50 minutes) and English (about 10 hours): what AI means for a PM, choosing the problem and the metric, data, classic ML, measuring models, LLMs, evals and model choice, prompts, RAG, agents, images and voice, human and machine experience, safety and governance, launch and operations, the business of AI products, and views by industry.</p>"
+            }
+        ],
+        "media": [
+            {
+                "type": "video",
+                "src": "assets/media/aipm_lesson_0-1.mp4",
+                "poster": "assets/img/aipm_lesson_0-1.jpg",
+                "caption": "Lesson 0.1 (English narration): what an AI PM decides"
+            }
+        ],
+        "links": [
+            {
+                "type": "udemy",
+                "label": "Udemy (Tiếng Việt)",
+                "url": "https://www.udemy.com/course/pm-no-code-ai-product-management-no-code-automation/"
+            },
+            {
+                "type": "udemy",
+                "label": "Udemy (English)",
+                "url": "https://www.udemy.com/course/ai-for-product-managers-build-ai-products-no-code/"
+            },
+            {
+                "type": "unica",
+                "label": "View on Unica",
+                "url": "https://unica.vn/pm-no-code-ai-product-management-no-code-automation"
+            }
+        ],
+        "media_layout": "grid"
+    },
+    {
+        "id": "system-design-for-pm",
+        "tier": "shipped",
+        "title": "System Design for PM",
+        "tagline": "A course for product people, in Vietnamese and English: 90 short lessons that build a super app from zero, so you follow what engineers say, see the trade-offs and ask better questions. No coding needed.",
+        "company": "Independent product",
+        "logo": "assets/img/pmnocode_logo_hex.png",
+        "role": "Course creator",
+        "period": "2026",
+        "platform": "Udemy · Unica · 90 lectures",
+        "industry": "EdTech · System Design",
+        "thumb": "assets/img/sdpm_cover.jpg?v=en",
+        "cover": "assets/img/sdpm_cover.jpg?v=en",
+        "tags": [
+            "System Design",
+            "APIs & Databases",
+            "Scaling",
+            "Payments"
+        ],
+        "links": [
+            {
+                "type": "udemy",
+                "label": "Udemy (Tiếng Việt)",
+                "url": "https://www.udemy.com/course/system-design-for-pm-vi"
+            },
+            {
+                "type": "udemy",
+                "label": "Udemy (English)",
+                "url": "https://www.udemy.com/course/system-design-for-pm-en/"
+            },
+            {
+                "type": "unica",
+                "label": "View on Unica",
+                "url": "https://unica.vn/system-design-cho-pm-hieu-he-thong-khong-can-code"
+            }
+        ],
+        "sections": [
+            {
+                "heading": "Who it is for",
+                "html": "<p>Product Owners, Product Managers and Business Analysts who work with engineering teams every day, people moving into product from a non-technical background, and founders, project managers and designers who want to understand what sits under the product.</p>"
+            },
+            {
+                "heading": "What students learn",
+                "list": [
+                    {
+                        "title": "How a product is built",
+                        "text": "How apps, servers and databases fit together; APIs, choosing a database, transactions, login and permissions."
+                    },
+                    {
+                        "title": "Launch and speed",
+                        "text": "Cloud, Docker, CI/CD and app releases; why an app is slow, and how caches, CDNs and indexes help."
+                    },
+                    {
+                        "title": "Peak hours and failures",
+                        "text": "Load balancers, scaling, replicas and sharding; retries, idempotency and high availability."
+                    },
+                    {
+                        "title": "Real product features",
+                        "text": "Queues and Kafka, payments and wallets, maps, search, chat, video, flash sales, A/B tests, microservices, data and AI."
+                    }
+                ]
+            },
+            {
+                "heading": "How it is taught",
+                "html": "<p>The whole course follows one product, PM Ship: a super app with food ordering, rides, a wallet, chat, shop videos and promotions. Each part opens with a problem PM Ship runs into and teaches only what is needed to understand it. Every lesson (5 to 8 minutes) uses animated diagrams, a trade-off table, an “Engineer says / It means” table that translates meeting phrases into plain language, and a list of sources.</p>"
+            },
+            {
+                "heading": "Course structure",
+                "html": "<p>90 lessons in Vietnamese (about 8 hours 20 minutes) across 18 parts, from going online (DNS, HTTP) to the first version, accounts, launch, speed, peak hours, failures, background work, payments, maps and search, chat, video, promotions, many teams and services, operations and security, and data and AI.</p>"
+            }
+        ],
+        "media": [
+            {
+                "type": "video",
+                "src": "assets/media/sdpm_lesson_0-1.mp4",
+                "poster": "assets/img/sdpm_lesson_0-1.jpg",
+                "caption": "Lesson 0.1 (Vietnamese narration): what PM Ship is made of, and who builds each part"
+            },
+            {
+                "type": "img",
+                "src": "assets/img/sdpm_lesson_2_5.jpg",
+                "caption": "Lesson 2.5: two customers order the last portion at the same time"
+            },
+            {
+                "type": "img",
+                "src": "assets/img/sdpm_lesson_5_2.jpg",
+                "caption": "Lesson 5.2: caches"
+            },
+            {
+                "type": "img",
+                "src": "assets/img/sdpm_lesson_8_3.jpg",
+                "caption": "Lesson 8.3: Kafka, the event stream of the whole system"
+            }
+        ],
+        "media_layout": "grid"
+    },
+    {
         "id": "cabina-ai",
         "tier": "shipped",
         "title": "Cabina Live",
@@ -587,259 +840,6 @@
                 "url": "https://play.google.com/store/apps/details?id=com.studio1650.ustillalive"
             }
         ]
-    },
-    {
-        "id": "pm-no-code",
-        "tier": "shipped",
-        "title": "AI for Product Managers",
-        "tagline": "A course for product people, in Vietnamese and English: 91 short lessons that follow one AI product from choosing the problem to launch, so you can make the decisions an AI product asks of a PM. No coding needed.",
-        "company": "Independent product",
-        "logo": "assets/img/pmnocode_logo_hex.png",
-        "role": "Course creator",
-        "period": "2026",
-        "platform": "Udemy · Unica · 91 lectures",
-        "industry": "EdTech · AI",
-        "thumb": "assets/img/aipm_cover.jpg",
-        "cover": "assets/img/aipm_cover.jpg",
-        "tags": [
-            "AI Products",
-            "LLM & RAG",
-            "AI Agents",
-            "Evals & Safety"
-        ],
-        "sections": [
-            {
-                "heading": "Who it is for",
-                "html": "<p>Product Managers, Product Owners and Business Analysts who work on AI features or are about to, people moving into AI products from operations, business or customer support, and founders, managers and designers who need to talk with ML teams and engineers.</p>"
-            },
-            {
-                "heading": "What students learn",
-                "list": [
-                    {
-                        "title": "Choosing the problem and the data",
-                        "text": "Picking AI problems worth solving, setting metrics, writing a PRD for a feature that can be wrong; labels, held-out sets, leakage and bias."
-                    },
-                    {
-                        "title": "Models and LLMs",
-                        "text": "Classic ML, precision and recall, A/B tests; embeddings, tokens, context windows, hallucination, evals, model choice, cost and latency."
-                    },
-                    {
-                        "title": "Prompts, RAG and agents",
-                        "text": "Prompt specs and versioning, retrieval and citations, RAG vs fine-tuning; tools, memory, MCP, prompt injection and agent permissions."
-                    },
-                    {
-                        "title": "Launch, safety and business",
-                        "text": "Designing for when the AI is wrong, human handoff, guardrails and red teaming, staged rollout, drift, ROI and pricing."
-                    }
-                ]
-            },
-            {
-                "heading": "How it is taught",
-                "html": "<p>The whole course follows one product, PM Assist: an AI customer-support app sold to businesses. Each lesson (5 to 8 minutes) is one situation and one PM decision, shown with PM Assist screens and animated diagrams. Every lesson lists its sources. No formulas and no code.</p>"
-            },
-            {
-                "heading": "Course structure",
-                "html": "<p>91 lessons across 17 parts, in Vietnamese (about 8 hours 50 minutes) and English (about 10 hours): what AI means for a PM, choosing the problem and the metric, data, classic ML, measuring models, LLMs, evals and model choice, prompts, RAG, agents, images and voice, human and machine experience, safety and governance, launch and operations, the business of AI products, and views by industry.</p>"
-            }
-        ],
-        "media": [
-            {
-                "type": "video",
-                "src": "assets/media/aipm_lesson_0-1.mp4",
-                "poster": "assets/img/aipm_lesson_0-1.jpg",
-                "caption": "Lesson 0.1 (English narration): what an AI PM decides"
-            }
-        ],
-        "links": [
-            {
-                "type": "udemy",
-                "label": "Udemy (Tiếng Việt)",
-                "url": "https://www.udemy.com/course/pm-no-code-ai-product-management-no-code-automation/"
-            },
-            {
-                "type": "udemy",
-                "label": "Udemy (English)",
-                "url": "https://www.udemy.com/course/ai-for-product-managers-build-ai-products-no-code/"
-            },
-            {
-                "type": "unica",
-                "label": "View on Unica",
-                "url": "https://unica.vn/pm-no-code-ai-product-management-no-code-automation"
-            }
-        ],
-        "media_layout": "grid"
-    },
-    {
-        "id": "system-design-for-pm",
-        "tier": "shipped",
-        "title": "System Design for PM",
-        "tagline": "A course for product people, in Vietnamese and English: 90 short lessons that build a super app from zero, so you follow what engineers say, see the trade-offs and ask better questions. No coding needed.",
-        "company": "Independent product",
-        "logo": "assets/img/pmnocode_logo_hex.png",
-        "role": "Course creator",
-        "period": "2026",
-        "platform": "Udemy · Unica · 90 lectures",
-        "industry": "EdTech · System Design",
-        "thumb": "assets/img/sdpm_cover.jpg",
-        "cover": "assets/img/sdpm_cover.jpg",
-        "tags": [
-            "System Design",
-            "APIs & Databases",
-            "Scaling",
-            "Payments"
-        ],
-        "links": [
-            {
-                "type": "udemy",
-                "label": "Udemy (Tiếng Việt)",
-                "url": "https://www.udemy.com/course/system-design-for-pm-vi"
-            },
-            {
-                "type": "udemy",
-                "label": "Udemy (English)",
-                "url": "https://www.udemy.com/course/system-design-for-pm-en/"
-            },
-            {
-                "type": "unica",
-                "label": "View on Unica",
-                "url": "https://unica.vn/system-design-cho-pm-hieu-he-thong-khong-can-code"
-            }
-        ],
-        "sections": [
-            {
-                "heading": "Who it is for",
-                "html": "<p>Product Owners, Product Managers and Business Analysts who work with engineering teams every day, people moving into product from a non-technical background, and founders, project managers and designers who want to understand what sits under the product.</p>"
-            },
-            {
-                "heading": "What students learn",
-                "list": [
-                    {
-                        "title": "How a product is built",
-                        "text": "How apps, servers and databases fit together; APIs, choosing a database, transactions, login and permissions."
-                    },
-                    {
-                        "title": "Launch and speed",
-                        "text": "Cloud, Docker, CI/CD and app releases; why an app is slow, and how caches, CDNs and indexes help."
-                    },
-                    {
-                        "title": "Peak hours and failures",
-                        "text": "Load balancers, scaling, replicas and sharding; retries, idempotency and high availability."
-                    },
-                    {
-                        "title": "Real product features",
-                        "text": "Queues and Kafka, payments and wallets, maps, search, chat, video, flash sales, A/B tests, microservices, data and AI."
-                    }
-                ]
-            },
-            {
-                "heading": "How it is taught",
-                "html": "<p>The whole course follows one product, PM Ship: a super app with food ordering, rides, a wallet, chat, shop videos and promotions. Each part opens with a problem PM Ship runs into and teaches only what is needed to understand it. Every lesson (5 to 8 minutes) uses animated diagrams, a trade-off table, an “Engineer says / It means” table that translates meeting phrases into plain language, and a list of sources.</p>"
-            },
-            {
-                "heading": "Course structure",
-                "html": "<p>90 lessons in Vietnamese (about 8 hours 20 minutes) across 18 parts, from going online (DNS, HTTP) to the first version, accounts, launch, speed, peak hours, failures, background work, payments, maps and search, chat, video, promotions, many teams and services, operations and security, and data and AI.</p>"
-            }
-        ],
-        "media": [
-            {
-                "type": "video",
-                "src": "assets/media/sdpm_lesson_0-1.mp4",
-                "poster": "assets/img/sdpm_lesson_0-1.jpg",
-                "caption": "Lesson 0.1 (Vietnamese narration): what PM Ship is made of, and who builds each part"
-            },
-            {
-                "type": "img",
-                "src": "assets/img/sdpm_lesson_2_5.jpg",
-                "caption": "Lesson 2.5: two customers order the last portion at the same time"
-            },
-            {
-                "type": "img",
-                "src": "assets/img/sdpm_lesson_5_2.jpg",
-                "caption": "Lesson 5.2: caches"
-            },
-            {
-                "type": "img",
-                "src": "assets/img/sdpm_lesson_8_3.jpg",
-                "caption": "Lesson 8.3: Kafka, the event stream of the whole system"
-            }
-        ],
-        "media_layout": "grid"
-    },
-    {
-        "id": "fintech-for-pms",
-        "tier": "shipped",
-        "title": "Fintech for PMs",
-        "tagline": "A course for product people, in Vietnamese and English: 56 short lessons that build a digital wallet from zero and follow the money through the wallet and the bank. No coding needed.",
-        "company": "Independent product",
-        "logo": "assets/img/pmnocode_logo_hex.png",
-        "role": "Course creator",
-        "period": "2026",
-        "platform": "Udemy · 56 lectures",
-        "industry": "EdTech · FinTech",
-        "thumb": "assets/img/fintech_cover.jpg",
-        "cover": "assets/img/fintech_cover.jpg",
-        "tags": [
-            "Wallets & Banks",
-            "Ledger & Reconciliation",
-            "Card Payments",
-            "Risk & Compliance"
-        ],
-        "links": [
-            {
-                "type": "udemy",
-                "label": "Udemy (Tiếng Việt)",
-                "url": "https://www.udemy.com/course/fintech-cho-pm/"
-            },
-            {
-                "type": "udemy",
-                "label": "Udemy (English)",
-                "url": "https://www.udemy.com/course/fintech-for-pms-how-digital-wallets-and-banks-work/"
-            }
-        ],
-        "sections": [
-            {
-                "heading": "Who it is for",
-                "html": "<p>Product Owners, Product Managers and Business Analysts working on wallets, payments or digital banking, people moving into financial products from a non-technical background, and founders, operations and support staff who work with a payments team.</p>"
-            },
-            {
-                "heading": "What students learn",
-                "list": [
-                    {
-                        "title": "Where the money sits",
-                        "text": "How a bank holds money, clearing and settlement, the wallet's safeguarding account, fund segregation and KYC."
-                    },
-                    {
-                        "title": "The ledger",
-                        "text": "Append-only records, double-entry bookkeeping, a chart of accounts and daily reconciliation with the bank."
-                    },
-                    {
-                        "title": "Moving money",
-                        "text": "Top up, transfer and withdraw without double charges; bank integration, card payments, QR, refunds and chargebacks."
-                    },
-                    {
-                        "title": "Running a wallet",
-                        "text": "How a wallet makes money, promotions and abuse, risk scoring, anti-money laundering, cross-border transfers and outages."
-                    }
-                ]
-            },
-            {
-                "heading": "How it is taught",
-                "html": "<p>The whole course follows one product, PM Pay: a digital wallet that partners with banks. Each lesson (6 to 8 minutes) takes one problem and one mechanism, with animated diagrams where money moves between parties and the ledger adds one line at a time. Every diagram keeps PM Pay's ledger apart from the real money in the bank, and every lesson lists its sources.</p>"
-            },
-            {
-                "heading": "Course structure",
-                "html": "<p>56 lessons across 11 parts, in Vietnamese (about 5 hours 50 minutes) and English (about 6 hours 36 minutes): banks, how a wallet holds customer money, the ledger, top up and transfer, integrating with banks and partners, card payments, paying shops, value-added services, risk and compliance, and going global.</p>"
-            }
-        ],
-        "media": [
-            {
-                "type": "video",
-                "src": "assets/media/fintech_lesson_0-1.mp4",
-                "poster": "assets/img/fintech_lesson_0-1.jpg",
-                "caption": "Lesson 0.1 (English narration): where does the money live? The six pieces of a wallet"
-            }
-        ],
-        "media_layout": "grid"
     },
     {
         "id": "daiichi-life",
