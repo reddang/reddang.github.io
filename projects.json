@@ -672,8 +672,8 @@
     {
         "id": "system-design-for-pm",
         "tier": "shipped",
-        "title": "System Design cho PM",
-        "tagline": "A Vietnamese course for product people: 90 short lessons that build a super app from zero, so you follow what engineers say, see the trade-offs and ask better questions. No coding needed.",
+        "title": "System Design for PM",
+        "tagline": "A course for product people, in Vietnamese and English: 90 short lessons that build a super app from zero, so you follow what engineers say, see the trade-offs and ask better questions. No coding needed.",
         "company": "Independent product",
         "logo": "assets/img/pmnocode_logo_hex.png",
         "role": "Course creator",
@@ -761,6 +761,82 @@
                 "type": "img",
                 "src": "assets/img/sdpm_lesson_8_3.jpg",
                 "caption": "Lesson 8.3: Kafka, the event stream of the whole system"
+            }
+        ],
+        "media_layout": "grid"
+    },
+    {
+        "id": "fintech-for-pms",
+        "tier": "shipped",
+        "title": "Fintech for PMs",
+        "tagline": "A course for product people, in Vietnamese and English: 56 short lessons that build a digital wallet from zero and follow the money through the wallet and the bank. No coding needed.",
+        "company": "Independent product",
+        "logo": "assets/img/pmnocode_logo_hex.png",
+        "role": "Course creator",
+        "period": "2026",
+        "platform": "Udemy · 56 lectures",
+        "industry": "EdTech · FinTech",
+        "thumb": "assets/img/fintech_cover.jpg",
+        "cover": "assets/img/fintech_cover.jpg",
+        "tags": [
+            "Wallets & Banks",
+            "Ledger & Reconciliation",
+            "Card Payments",
+            "Risk & Compliance"
+        ],
+        "links": [
+            {
+                "type": "udemy",
+                "label": "Udemy (Tiếng Việt)",
+                "url": "https://www.udemy.com/course/fintech-cho-pm/"
+            },
+            {
+                "type": "udemy",
+                "label": "Udemy (English)",
+                "url": "https://www.udemy.com/course/fintech-for-pms-how-digital-wallets-and-banks-work/"
+            }
+        ],
+        "sections": [
+            {
+                "heading": "Who it is for",
+                "html": "<p>Product Owners, Product Managers and Business Analysts working on wallets, payments or digital banking, people moving into financial products from a non-technical background, and founders, operations and support staff who work with a payments team.</p>"
+            },
+            {
+                "heading": "What students learn",
+                "list": [
+                    {
+                        "title": "Where the money sits",
+                        "text": "How a bank holds money, clearing and settlement, the wallet's safeguarding account, fund segregation and KYC."
+                    },
+                    {
+                        "title": "The ledger",
+                        "text": "Append-only records, double-entry bookkeeping, a chart of accounts and daily reconciliation with the bank."
+                    },
+                    {
+                        "title": "Moving money",
+                        "text": "Top up, transfer and withdraw without double charges; bank integration, card payments, QR, refunds and chargebacks."
+                    },
+                    {
+                        "title": "Running a wallet",
+                        "text": "How a wallet makes money, promotions and abuse, risk scoring, anti-money laundering, cross-border transfers and outages."
+                    }
+                ]
+            },
+            {
+                "heading": "How it is taught",
+                "html": "<p>The whole course follows one product, PM Pay: a digital wallet that partners with banks. Each lesson (6 to 8 minutes) takes one problem and one mechanism, with animated diagrams where money moves between parties and the ledger adds one line at a time. Every diagram keeps PM Pay's ledger apart from the real money in the bank, and every lesson lists its sources.</p>"
+            },
+            {
+                "heading": "Course structure",
+                "html": "<p>56 lessons across 11 parts, in Vietnamese (about 5 hours 50 minutes) and English (about 6 hours 36 minutes): banks, how a wallet holds customer money, the ledger, top up and transfer, integrating with banks and partners, card payments, paying shops, value-added services, risk and compliance, and going global.</p>"
+            }
+        ],
+        "media": [
+            {
+                "type": "video",
+                "src": "assets/media/fintech_lesson_0-1.mp4",
+                "poster": "assets/img/fintech_lesson_0-1.jpg",
+                "caption": "Lesson 0.1 (English narration): where does the money live? The six pieces of a wallet"
             }
         ],
         "media_layout": "grid"
